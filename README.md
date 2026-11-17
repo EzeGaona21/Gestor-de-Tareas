@@ -1,39 +1,42 @@
-# 📝 Gestor de Tareas en Python (Tkinter + SQLite)
+# Gestor de Tareas (Python + Tkinter + SQLite)
 
-Aplicación de escritorio simple y elegante para administrar tareas. Guarda la información en **SQLite** y ofrece una interfaz gráfica con **Tkinter**.
+App de escritorio para administrar tareas, con interfaz gráfica en Tkinter y datos guardados en SQLite.
 
-## ✨ Funcionalidades
-- Agregar nuevas tareas
-- Marcar tareas como hechas / pendientes
-- Eliminar tareas
-- Persistencia en `tasks.db` (SQLite)
+## Qué hace
 
-## 🚀 Ejecutar
-1. Descargá y descomprimí el ZIP.
-2. Asegurate de tener **Python 3.9+**.
-3. Abrí una terminal en la carpeta del proyecto y ejecutá:
-   ```bash
-   python main.py
-   ```
+- Agregar tareas.
+- Marcar tareas como hechas o pendientes.
+- Eliminar tareas.
+- Guardar todo en `tasks.db` (SQLite), que se crea solo la primera vez.
 
-> 💡 Tkinter viene incluido en la mayoría de instalaciones de Python. En Linux puede que necesites instalar `python3-tk` con tu gestor de paquetes.
+## Cómo correrlo
 
-## 📂 Estructura
-```
-todo-app-python/
-├─ main.py
-├─ ui.py
-├─ database.py
-├─ requirements.txt
-└─ tasks.db (se genera automáticamente)
+Necesitás Python 3.9 o superior. No hace falta instalar dependencias: Tkinter viene con la mayoría de las instalaciones de Python (en Linux puede que tengas que instalar `python3-tk`).
+
+```bash
+git clone https://github.com/EzeGaona21/Gestor-de-Tareas.git
+cd Gestor-de-Tareas
+python main.py
 ```
 
-## 🧩 Ideas para mejorar
-- Filtros (hechas / pendientes)
-- Edición de título
-- Categorías y fechas límite
-- Exportar a CSV
-- Tests unitarios (pytest)
+## Estructura
 
-## 📜 Licencia
-MIT
+```
+Gestor-de-Tareas/
+├─ main.py           # punto de entrada
+├─ ui.py             # interfaz con Tkinter
+├─ database.py       # acceso a SQLite
+└─ requirements.txt
+```
+
+## Ideas para mejorar
+
+- Filtros (hechas / pendientes).
+- Edición del título.
+- Categorías y fechas límite.
+- Exportar a CSV.
+- Tests unitarios con pytest.
+
+---
+
+Autor: [Ezequiel Gaona](https://www.linkedin.com/in/ezequielgaona) · [GitHub](https://github.com/EzeGaona21)
